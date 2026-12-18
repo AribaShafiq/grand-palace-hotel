@@ -32,17 +32,3 @@ bookingForm.addEventListener("submit", function(event) {
 
 });
 
-// Contact Form
-const contactForm = document.getElementById("contactForm");
-
-contactForm.addEventListener("submit", function(event) {
-
-    event.preventDefault();
-
-    document.getElementById("contactMessage").textContent =
-        "Thank you! Your message has been received.";
-
-    contactForm.reset();
-
-});
-
