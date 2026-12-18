@@ -227,29 +227,37 @@
 
         </div>
 
-        <form class="booking-form" id="bookingForm">
-
+        <form class="booking-form" id="bookingForm"
+        action="https://formspree.io/f/mzegarjg" method="POST">
+        <div class="form-group">
+             <label for="customerName">Your Name</label>
+             <input type="text" id="customerName"
+             name="name" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+             <label for="customerEmail">Your Email</label>
+             <input type="email" id="customerEmail"
+             name="email" placeholder="Enter your email" required>
+        </div>
             <div class="form-group">
 
                 <label for="checkin">Check-in Date</label>
 
-                <input type="date" id="checkin" required>
-
+                <input type="date" id="checkin" name="checkin" required>
             </div>
 
             <div class="form-group">
 
                 <label for="checkout">Check-out Date</label>
 
-                <input type="date" id="checkout" required>
-
+                <input type="date" id="checkout" name="checkout" required>
             </div>
 
             <div class="form-group">
 
                 <label for="guests">Guests</label>
 
-                <select id="guests" required>
+                <select id="guests" name="guests" required>
 
                     <option value="">Select Guests</option>
                     <option value="1">1 Guest</option>
@@ -265,7 +273,7 @@
 
                 <label for="roomType">Room Type</label>
 
-                <select id="roomType" required>
+                <select id="roomType" name="roomType" required>
 
                     <option value="">Select Room</option>
                     <option value="Deluxe Room">Deluxe Room</option>
